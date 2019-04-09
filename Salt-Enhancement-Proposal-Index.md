@@ -1,0 +1,11 @@
+# Salt Enhancement Proposals
+
+SEP # | Title | Status
+|---: |-------|-------
+| 1 | [Standardize on the format of changelogs](https://github.com/saltstack/salt-enhancement-proposals/blob/master/accepted/0001-changelog-format.md) | *Accepted*
+| 2 | [Add worker_cache](https://github.com/saltstack/salt-enhancement-proposals/pull/3) | *Draft*
+| 3 | [More SEP Statuses](https://github.com/saltstack/salt-enhancement-proposals/pull/6) | *Final Comment*
+| 4 | [Develop First Policy](https://github.com/saltstack/salt-enhancement-proposals/pull/7/files) | *Draft*
+| 5 | [Retiring Python 2 Support](https://github.com/saltstack/salt-enhancement-proposals/pull/8) | *Draft*
+| 6 | [Remote Client](https://github.com/saltstack/salt-enhancement-proposals/pull/9) | *Final Comment*
+| 7 | [Change Requisites and Excludes](https://github.com/saltstack/salt-enhancement-proposals/pull/10) | *Draft*
