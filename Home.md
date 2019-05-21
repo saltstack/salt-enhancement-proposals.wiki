@@ -11,3 +11,4 @@ SEP # | Title | Status
 | 7 | [Change Requisites and Excludes](https://github.com/saltstack/salt-enhancement-proposals/pull/10) | *Draft*
 | 8 | [Python 3 Salt SSH](https://github.com/saltstack/salt-enhancement-proposals/pull/11) | *Draft*
 | 9 | [Working Groups](https://github.com/saltstack/salt-enhancement-proposals/pull/12) | *Draft*
+| 10 | [PR Merge Requirements](https://github.com/saltstack/salt-enhancement-proposals/pull/13) | *Draft*
