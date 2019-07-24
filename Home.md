@@ -13,3 +13,5 @@ SEP # | Title | Status
 | 9 | [Working Groups](https://github.com/saltstack/salt-enhancement-proposals/pull/12) | *Accepted*
 | 10 | [PR Merge Requirements](https://github.com/saltstack/salt-enhancement-proposals/pull/13) | *Draft*
 | 11 | [Copy python.exe to salt-minion.exe on Windows](https://github.com/saltstack/salt-enhancement-proposals/pull/15) | *Draft*
+| 12 | [Engines live configuration](https://github.com/saltstack/salt-enhancement-proposals/pull/16) | *Draft*
+
