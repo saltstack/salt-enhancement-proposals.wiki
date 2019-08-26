@@ -9,7 +9,7 @@ SEP # | Title | Status
 | 5 | [Retiring Python 2 Support](https://github.com/saltstack/salt-enhancement-proposals/pull/8) | *Accepted*
 | 6 | [Remote Client](https://github.com/saltstack/salt-enhancement-proposals/pull/9) | *Accepted*
 | 7 | [Change Requisites and Excludes](https://github.com/saltstack/salt-enhancement-proposals/pull/10) | *Draft*
-| 8 | [Python 3 Salt SSH](https://github.com/saltstack/salt-enhancement-proposals/pull/11) | *Draft*
+| 8 | [Python 3 Salt SSH](https://github.com/saltstack/salt-enhancement-proposals/pull/11) | *Accepted*
 | 9 | [Working Groups](https://github.com/saltstack/salt-enhancement-proposals/pull/12) | *Accepted*
 | 10 | [PR Merge Requirements](https://github.com/saltstack/salt-enhancement-proposals/pull/13) | *Draft*
 | 11 | [Copy python.exe to salt-minion.exe on Windows](https://github.com/saltstack/salt-enhancement-proposals/pull/15) | *Draft*
