@@ -16,3 +16,4 @@ SEP # | Title | Status
 | 12 | [Engines live configuration](https://github.com/saltstack/salt-enhancement-proposals/pull/16) | *Draft*
 | 13 | [Addition of State Compose Function](https://github.com/saltstack/salt-enhancement-proposals/pull/17) | *Draft*
 | 14 | [Changes to Branching and Release Strategy](https://github.com/saltstack/salt-enhancement-proposals/pull/20) | *Draft*
+| 15 | [Blacken Salt](https://github.com/saltstack/salt-enhancement-proposals/pull/21) | *Draft*
