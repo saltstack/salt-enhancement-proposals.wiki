@@ -18,4 +18,4 @@ SEP # | Title | Status
 | 14 | [Changes to Branching and Release Strategy](https://github.com/saltstack/salt-enhancement-proposals/pull/20) | *Accepted*
 | 15 | [Blacken Salt](https://github.com/saltstack/salt-enhancement-proposals/pull/21) | *Final Comment*
 | 16 | [Delayed Rendering](https://github.com/saltstack/salt-enhancement-proposals/pull/22) | *Withdrawn*
-| 17 | [Job acknowledgement events](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | *Draft*
+| 17 | [Job acknowledgement events](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | *Final Comment*
