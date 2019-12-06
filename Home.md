@@ -2,20 +2,20 @@
 
 SEP # | Title | Status
 |---: |-------|-------
-| 1 | [Standardize on the format of changelogs](https://github.com/saltstack/salt-enhancement-proposals/blob/master/accepted/0001-changelog-format.md) | *Accepted*
-| 2 | [Add worker_cache](https://github.com/saltstack/salt-enhancement-proposals/pull/3) | *Abandoned*
-| 3 | [More SEP Statuses](https://github.com/saltstack/salt-enhancement-proposals/pull/6) | *Accepted*
-| 4 | [Develop First Policy](https://github.com/saltstack/salt-enhancement-proposals/pull/7/files) | *Rejected*
-| 5 | [Retiring Python 2 Support](https://github.com/saltstack/salt-enhancement-proposals/pull/8) | *Accepted*
-| 6 | [Remote Client](https://github.com/saltstack/salt-enhancement-proposals/pull/9) | *Accepted*
+| 1 | [Standardize on the format of changelogs](https://github.com/saltstack/salt-enhancement-proposals/blob/master/accepted/0001-changelog-format.md) | **Accepted**
+| 2 | [Add worker_cache](https://github.com/saltstack/salt-enhancement-proposals/pull/3) | **Abandoned**
+| 3 | [More SEP Statuses](https://github.com/saltstack/salt-enhancement-proposals/pull/6) | **Accepted**
+| 4 | [Develop First Policy](https://github.com/saltstack/salt-enhancement-proposals/pull/7/files) | **Rejected**
+| 5 | [Retiring Python 2 Support](https://github.com/saltstack/salt-enhancement-proposals/pull/8) | **Accepted**
+| 6 | [Remote Client](https://github.com/saltstack/salt-enhancement-proposals/pull/9) | **Accepted**
 | 7 | [Change Requisites and Excludes](https://github.com/saltstack/salt-enhancement-proposals/pull/10) | *Draft*
-| 8 | [Python 3 Salt SSH](https://github.com/saltstack/salt-enhancement-proposals/pull/11) | *Accepted*
-| 9 | [Working Groups](https://github.com/saltstack/salt-enhancement-proposals/pull/12) | *Accepted*
-| 10 | [PR Merge Requirements](https://github.com/saltstack/salt-enhancement-proposals/pull/13) | *Accepted*
+| 8 | [Python 3 Salt SSH](https://github.com/saltstack/salt-enhancement-proposals/pull/11) | **Accepted**
+| 9 | [Working Groups](https://github.com/saltstack/salt-enhancement-proposals/pull/12) | **Accepted**
+| 10 | [PR Merge Requirements](https://github.com/saltstack/salt-enhancement-proposals/pull/13) | **Accepted**
 | 11 | [Copy python.exe to salt-minion.exe on Windows](https://github.com/saltstack/salt-enhancement-proposals/pull/15) | *Draft*
 | 12 | [Engines live configuration](https://github.com/saltstack/salt-enhancement-proposals/pull/16) | *Draft*
 | 13 | [Addition of State Compose Function](https://github.com/saltstack/salt-enhancement-proposals/pull/17) | *Draft*
-| 14 | [Changes to Branching and Release Strategy](https://github.com/saltstack/salt-enhancement-proposals/pull/20) | *Accepted*
-| 15 | [Blacken Salt](https://github.com/saltstack/salt-enhancement-proposals/pull/21) | *Accepted*
+| 14 | [Changes to Branching and Release Strategy](https://github.com/saltstack/salt-enhancement-proposals/pull/20) | **Accepted**
+| 15 | [Blacken Salt](https://github.com/saltstack/salt-enhancement-proposals/pull/21) | **Accepted**
 | 16 | [Delayed Rendering](https://github.com/saltstack/salt-enhancement-proposals/pull/22) | *Withdrawn*
 | 17 | [Job acknowledgement events](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | *Final Comment*
