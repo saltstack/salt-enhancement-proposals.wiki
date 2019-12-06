@@ -17,5 +17,5 @@ SEP # | Title | Status
 | 13 | [Addition of State Compose Function](https://github.com/saltstack/salt-enhancement-proposals/pull/17) | *Draft*
 | 14 | [Changes to Branching and Release Strategy](https://github.com/saltstack/salt-enhancement-proposals/pull/20) | **Accepted**
 | 15 | [Blacken Salt](https://github.com/saltstack/salt-enhancement-proposals/pull/21) | **Accepted**
-| 16 | [Delayed Rendering](https://github.com/saltstack/salt-enhancement-proposals/pull/22) | *Withdrawn*
+| 16 | [Delayed Rendering](https://github.com/saltstack/salt-enhancement-proposals/pull/22) | **Withdrawn**
 | 17 | [Job acknowledgement events](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | *Final Comment*
