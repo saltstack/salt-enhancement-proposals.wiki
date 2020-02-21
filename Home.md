@@ -12,7 +12,7 @@ SEP # | Title | Status
 | 8 | [Python 3 Salt SSH](https://github.com/saltstack/salt-enhancement-proposals/pull/11) | **Accepted**
 | 9 | [Working Groups](https://github.com/saltstack/salt-enhancement-proposals/pull/12) | **Accepted**
 | 10 | [PR Merge Requirements](https://github.com/saltstack/salt-enhancement-proposals/pull/13) | **Accepted**
-| 11 | [Copy python.exe to salt-minion.exe on Windows](https://github.com/saltstack/salt-enhancement-proposals/pull/15) | *Final Comment*
+| 11 | [Copy python.exe to salt-minion.exe on Windows](https://github.com/saltstack/salt-enhancement-proposals/pull/15) | **Rejected**
 | 12 | [Engines live configuration](https://github.com/saltstack/salt-enhancement-proposals/pull/16) | **Accepted**
 | 13 | [Addition of State Compose Function](https://github.com/saltstack/salt-enhancement-proposals/pull/17) | **Abandoned**
 | 14 | [Changes to Branching and Release Strategy](https://github.com/saltstack/salt-enhancement-proposals/pull/20) | **Accepted**
