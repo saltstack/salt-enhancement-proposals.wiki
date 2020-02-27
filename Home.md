@@ -20,3 +20,5 @@ SEP # | Title | Status
 | 16 | [Delayed Rendering](https://github.com/saltstack/salt-enhancement-proposals/pull/22) | **Withdrawn**
 | 17 | [Job acknowledgement events](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Accepted**
 | 18 | [Release Label Improvements](https://github.com/saltstack/salt-enhancement-proposals/pull/24) | *Draft*
+| 19 | [Run salt-master as non-root user](https://github.com/saltstack/salt-enhancement-proposals/pull/25) | *Draft*
+
