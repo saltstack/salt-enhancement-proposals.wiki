@@ -19,7 +19,7 @@ SEP # | Title | Status
 | 15 | [Blacken Salt](https://github.com/saltstack/salt-enhancement-proposals/pull/21) | **Accepted**
 | 16 | [Delayed Rendering](https://github.com/saltstack/salt-enhancement-proposals/pull/22) | **Withdrawn**
 | 17 | [Job acknowledgement events](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Accepted**
-| 18 | [Release Label Improvements](https://github.com/saltstack/salt-enhancement-proposals/pull/24) | *Draft*
+| 18 | [Release Label Improvements](https://github.com/saltstack/salt-enhancement-proposals/pull/24) | **Accepted**
 | 19 | [Run salt-master as non-root user](https://github.com/saltstack/salt-enhancement-proposals/pull/25) | *Draft*
 | 20 | [Python version suppor](https://github.com/saltstack/salt-enhancement-proposals/pull/26) | *Draft*
 | 21 | [Onchanges state requisite](https://github.com/saltstack/salt-enhancement-proposals/pull/27) | *Draft*
