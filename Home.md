@@ -25,3 +25,4 @@ SEP # | Title | Status
 | 21 | [Onchanges state requisite](https://github.com/saltstack/salt-enhancement-proposals/pull/27) | *Draft*
 | 22 | [Adding corn grains](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Withdrawn**
 | 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | *Draft*
+| 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | *Draft*
