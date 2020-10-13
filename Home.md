@@ -26,3 +26,7 @@ SEP # | Title | Status
 | 22 | [Adding corn grains](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Withdrawn**
 | 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | *Draft*
 | 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | *Draft*
+| 25 | [Add runtime registers to salt](https://github.com/saltstack/salt-enhancement-proposals/pull/33) | *Draft*
+| 26 | [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34) | *Draft*
+| 27 | [Create Community Advisory Board](https://github.com/saltstack/salt-enhancement-proposals/pull/36) | *Draft*
+| 28 | [proposal to add inclusive-language](https://github.com/saltstack/salt-enhancement-proposals/pull/37) | *Draft*
