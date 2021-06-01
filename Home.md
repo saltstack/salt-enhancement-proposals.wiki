@@ -34,3 +34,4 @@ SEP # | Title | Status
 | 30 | [Event Driven State Enforcer](https://github.com/saltstack/salt-enhancement-proposals/pull/40) | *Draft*
 | 31 | [Replace freenode references with liberachat.](https://github.com/saltstack/salt-enhancement-proposals/pull/46) | *Draft*
 | 32 | [master_key_rotation_for_disconnected_minions](https://github.com/saltstack/salt-enhancement-proposals/pull/48) | *Draft*
+| 33 | [Re-adding point zero to major Salt versions](https://github.com/saltstack/salt-enhancement-proposals/pull/49) | *Draft*
