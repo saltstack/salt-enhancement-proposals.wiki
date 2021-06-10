@@ -22,7 +22,7 @@ SEP # | Title | Status
 | 18 | [Release Label Improvements](https://github.com/saltstack/salt-enhancement-proposals/pull/24) | **Accepted**
 | 19 | [Run salt-master as non-root user](https://github.com/saltstack/salt-enhancement-proposals/pull/25) | *Final Comment Period*
 | 20 | [Python version support](https://github.com/saltstack/salt-enhancement-proposals/pull/26) | **Accepted**
-| 21 | [Onchanges state requisite](https://github.com/saltstack/salt-enhancement-proposals/pull/27) | *Draft*
+| 21 | [Onchanges state requisite](https://github.com/saltstack/salt-enhancement-proposals/pull/27) | *Withdrawn*
 | 22 | [Adding corn grains](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Withdrawn**
 | 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | *Final Comment Period*
 | 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | *Draft*
