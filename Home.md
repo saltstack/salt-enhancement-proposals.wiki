@@ -32,6 +32,6 @@ SEP # | Title | Status
 | 28 | [proposal to add inclusive-language](https://github.com/saltstack/salt-enhancement-proposals/pull/37) | *Final Comment Period*
 | 29 | [Proposed changes to the pkg beacon](https://github.com/saltstack/salt-enhancement-proposals/pull/39) | *Final Comment Period*
 | 30 | [Event Driven State Enforcer](https://github.com/saltstack/salt-enhancement-proposals/pull/40) | *Draft*
-| 31 | [Replace freenode references with liberachat.](https://github.com/saltstack/salt-enhancement-proposals/pull/46) | *Draft*
+| 31 | [Replace freenode references with liberachat.](https://github.com/saltstack/salt-enhancement-proposals/pull/46) | **Accepted**
 | 32 | [master_key_rotation_for_disconnected_minions](https://github.com/saltstack/salt-enhancement-proposals/pull/48) | *Draft*
-| 33 | [Re-adding point zero to major Salt versions](https://github.com/saltstack/salt-enhancement-proposals/pull/49) | *Draft*
+| 33 | [Re-adding point zero to major Salt versions](https://github.com/saltstack/salt-enhancement-proposals/pull/49) | *Final Comment Period*
