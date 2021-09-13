@@ -37,3 +37,4 @@ SEP # | Title | Status
 | 33 | [Re-adding point zero to major Salt versions](https://github.com/saltstack/salt-enhancement-proposals/pull/49) | **Accepted**
 | 34 | [Inclusive Language Proposal](https://github.com/saltstack/salt-enhancement-proposals/pull/54) | *Draft*
 | 35 | [Standardize log rotate settings in minion configs](https://github.com/saltstack/salt-enhancement-proposals/pull/57) | *Draft*
+| 36 | [salt-ssh configurable compression](https://github.com/saltstack/salt-enhancement-proposals/pull/58) | *Draft*
