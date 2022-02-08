@@ -38,4 +38,4 @@ SEP # | Title | Status
 | 34 | [Inclusive Language Proposal](https://github.com/saltstack/salt-enhancement-proposals/pull/54) | *Draft*
 | 35 | [Standardize log rotate settings in minion configs](https://github.com/saltstack/salt-enhancement-proposals/pull/57) | *Draft*
 | 36 | [salt-ssh configurable compression](https://github.com/saltstack/salt-enhancement-proposals/pull/58) | *Draft*
-| 37 | [pluggable transport](https://github.com/saltstack/salt-enhancement-proposals/pull/59) | *Draft*
+| 37 | [pluggable transport](https://github.com/saltstack/salt-enhancement-proposals/pull/59) | **Accepted**
