@@ -25,12 +25,12 @@ SEP # | Title | Status
 | 21 | [Onchanges state requisite](https://github.com/saltstack/salt-enhancement-proposals/pull/27) | **Withdrawn**
 | 22 | [Adding corn grains](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Withdrawn**
 | 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | *Final Comment Period*
-| 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | *Draft*
+| 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | **Accepted**
 | 25 | [Add runtime registers to salt](https://github.com/saltstack/salt-enhancement-proposals/pull/33) | *Final Comment Period*
 | 26 | [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34) | *Final Comment Period*
 | 27 | [Create Community Advisory Board](https://github.com/saltstack/salt-enhancement-proposals/pull/36) | **Abandoned**
-| 28 | [proposal to add inclusive-language](https://github.com/saltstack/salt-enhancement-proposals/pull/37) | *Final Comment Period*
-| 29 | [Proposed changes to the pkg beacon](https://github.com/saltstack/salt-enhancement-proposals/pull/39) | *Final Comment Period*
+| 28 | [proposal to add inclusive-language](https://github.com/saltstack/salt-enhancement-proposals/pull/37) | **Replaced** (by 34)
+| 29 | [Proposed changes to the pkg beacon](https://github.com/saltstack/salt-enhancement-proposals/pull/39) | **Accepted**
 | 30 | [Event Driven State Enforcer](https://github.com/saltstack/salt-enhancement-proposals/pull/40) | *Draft*
 | 31 | [Replace freenode references with liberachat.](https://github.com/saltstack/salt-enhancement-proposals/pull/46) | **Accepted**
 | 32 | [master_key_rotation_for_disconnected_minions](https://github.com/saltstack/salt-enhancement-proposals/pull/48) | *Draft*
