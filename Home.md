@@ -24,7 +24,7 @@ SEP # | Title | Status
 | 20 | [Python version support](https://github.com/saltstack/salt-enhancement-proposals/pull/26) | **Accepted**
 | 21 | [Onchanges state requisite](https://github.com/saltstack/salt-enhancement-proposals/pull/27) | **Withdrawn**
 | 22 | [Adding corn grains](https://github.com/saltstack/salt-enhancement-proposals/pull/23) | **Withdrawn**
-| 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | *Final Comment Period*
+| 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | **Abandoned**
 | 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | **Accepted**
 | 25 | [Add runtime registers to salt](https://github.com/saltstack/salt-enhancement-proposals/pull/33) | *Final Comment Period*
 | 26 | [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34) | **Accepted**
