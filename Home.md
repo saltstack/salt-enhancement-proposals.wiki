@@ -27,7 +27,7 @@ SEP # | Title | Status
 | 23 | [File protocol listing details](https://github.com/saltstack/salt-enhancement-proposals/pull/31) | *Final Comment Period*
 | 24 | [Add sub state return](https://github.com/saltstack/salt-enhancement-proposals/pull/32) | **Accepted**
 | 25 | [Add runtime registers to salt](https://github.com/saltstack/salt-enhancement-proposals/pull/33) | *Final Comment Period*
-| 26 | [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34) | *Final Comment Period*
+| 26 | [Package Salt with Tiamat](https://github.com/saltstack/salt-enhancement-proposals/pull/34) | **Accepted**
 | 27 | [Create Community Advisory Board](https://github.com/saltstack/salt-enhancement-proposals/pull/36) | **Abandoned**
 | 28 | [proposal to add inclusive-language](https://github.com/saltstack/salt-enhancement-proposals/pull/37) | **Replaced** (by 34)
 | 29 | [Proposed changes to the pkg beacon](https://github.com/saltstack/salt-enhancement-proposals/pull/39) | **Accepted**
