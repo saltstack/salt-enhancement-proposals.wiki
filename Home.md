@@ -39,3 +39,4 @@ SEP # | Title | Status
 | 35 | [Standardize log rotate settings in minion configs](https://github.com/saltstack/salt-enhancement-proposals/pull/57) | *Draft*
 | 36 | [salt-ssh configurable compression](https://github.com/saltstack/salt-enhancement-proposals/pull/58) | *Final Comment Period*
 | 37 | [pluggable transport](https://github.com/saltstack/salt-enhancement-proposals/pull/59) | **Accepted**
+| 38 | [An idea for pillar fileserver](https://github.com/saltstack/salt-enhancement-proposals/pull/61) | *Draft*
