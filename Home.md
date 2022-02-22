@@ -36,7 +36,7 @@ SEP # | Title | Status
 | 32 | [master_key_rotation_for_disconnected_minions](https://github.com/saltstack/salt-enhancement-proposals/pull/48) | *Draft*
 | 33 | [Re-adding point zero to major Salt versions](https://github.com/saltstack/salt-enhancement-proposals/pull/49) | **Accepted**
 | 34 | [Inclusive Language Proposal](https://github.com/saltstack/salt-enhancement-proposals/pull/54) | **Accepted**
-| 35 | [Standardize log rotate settings in minion configs](https://github.com/saltstack/salt-enhancement-proposals/pull/57) | *Draft*
+| 35 | [Standardize log rotate settings in minion configs](https://github.com/saltstack/salt-enhancement-proposals/pull/57) | *Final Comment Period*
 | 36 | [salt-ssh configurable compression](https://github.com/saltstack/salt-enhancement-proposals/pull/58) | *Final Comment Period*
 | 37 | [pluggable transport](https://github.com/saltstack/salt-enhancement-proposals/pull/59) | **Accepted**
 | 38 | [An idea for pillar fileserver](https://github.com/saltstack/salt-enhancement-proposals/pull/61) | *Draft*
